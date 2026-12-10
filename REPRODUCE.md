@@ -54,5 +54,5 @@ the `future` branch; commit dates come from the data.
 
 ## AI
 
-Claude Code with Claude Opus 5.5 (`claude-opus-5-5`) wrote the scripts and these documents and ran the checks. No AI
+An AI model wrote the scripts and these documents and ran the checks. No AI
 model wrote, translated or changed legal text, and no model runs at fetch or build time.
